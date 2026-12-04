@@ -19,8 +19,9 @@ I have a PhD in Finance from the Fuqua School of Business at Duke University and
 ## Updates
 
 
-- 2026.11.25: <span style="color: red;">**New version**</span> of [Information and Preferences in Shareholder Voting](<{{ site.baseurl }}/files/papers/strategic_voting.pdf>){:target="_blank"}{:rel="noopener noreferrer"}
+- 2026.12.04: <span style="color: red;">**New version**</span> of [Information and Preferences in Shareholder Voting](<{{ site.baseurl }}/files/papers/strategic_voting.pdf>){:target="_blank"}{:rel="noopener noreferrer"}
     - Presenting at the [2027 North American Winter Meeting of the Econometric Society](https://www.econometricsociety.org/regional-activities/schedule/2027/01/03/2027-North-American-Winter-Meeting-Washington-DC){:target="_blank"}{:rel="noopener noreferrer"}
+    - Presenting at the [Midwest Finance Association](https://www.midwestfinance.org/){:target="_blank"}{:rel="noopener noreferrer"}
 - 2026.11.13: <span style="color: red;">**New version**</span> of [Human Capital, Competition and Mobility in the Managerial Labor Market](<{{ site.baseurl }}/files/papers/ceo_human_capital.pdf>){:target="_blank"}{:rel="noopener noreferrer"}
 - 2026.10.08: <span style="color: red;">**New version**</span> of [Shareholder Voice and Executive Compensation](<{{ site.baseurl }}/files/papers/shareholder_voice.pdf>){:target="_blank"}{:rel="noopener noreferrer"}
 - 2026.08.31: <span style="color: red;">**New paper**</span>: [Beyond the Ballot: Shareholder Engagement and Governance Dynamics](<{{ site.baseurl }}/files/papers/engagement_voting.pdf>){:target="_blank"}{:rel="noopener noreferrer"}
